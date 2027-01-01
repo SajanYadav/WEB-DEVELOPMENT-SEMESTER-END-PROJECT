@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+     <h1>🏢 Apartment Visitor &amp; Delivery Log</h1>
+  <div class="box">
+    <h2>Visitor Entry</h2>
+    <input type="text" id="vName"  placeholder="Visitor name">
+    <input type="text" id="vPhone" placeholder="Phone number">
+    <input type="text" id="vFlat"  placeholder="Flat no. (e.g. A-101)">
+    <input type="text" id="vPurpose" placeholder="Purpose of visit">
+    <button onclick="addVisitor()">Add Visitor</button>
+
+    <table>
+      <thead>
+        <tr><th>Name</th>
+            <th>Phone</th>
+            <th>Flat</th>
+            <th>Purpose</th>
+            <th>In Time</th>
+            <th>Out Time</th>
+            <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="visitorTable"></tbody>
+    </table>
+  </div>
+
+    <div class="box">
+    <h2>Delivery Entry</h2>
+    <input type="text" id="dFlat" placeholder="Flat no. (e.g. B-202)">
+    <input type="text" id="dCompany" placeholder="Courier (Amazon, Swiggy...)">
+    <input type="text" id="dPerson" placeholder="Delivery person name">
+    <button onclick="addDelivery()">Add Delivery</button>
+
+    <table>
+      <thead>
+        <tr><th>Flat</th><th>Courier</th><th>Delivery Person</th>
+            <th>Received At</th><th>Status</th><th>Action</th></tr>
+      </thead>
+      <tbody id="deliveryTable"></tbody>
+    </table>
+  </div>
+
+   <div class="box">
+    <h2>Search</h2>
+    <input type="text" id="searchBox" placeholder="Type name / flat / courier..." onkeyup="showAll()">
+    <button class="red" onclick="clearAll()">Clear All Data</button>
+  </div>
+</body>
+</html>
